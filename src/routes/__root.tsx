@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Toaster } from "@/components/ui/sonner";
+import AIAssistant from "@/components/AIAssistant";
 import { LangProvider } from "@/lib/erp/i18n";
 import { AppShell } from "@/components/erp/app-shell";
 
@@ -134,6 +135,7 @@ function RootComponent() {
         <AppShell>
           <Outlet />
         </AppShell>
+        <AIAssistant />
         <Toaster richColors position="top-center" />
       </LangProvider>
     </QueryClientProvider>
